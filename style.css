@@ -1,0 +1,138 @@
+@layer colors {
+  :root{
+  
+
+--Blue-600: hsl(185, 75%, 39%);
+--Navy-950: hsl(229, 23%, 23%);
+--Gray-500: hsl(227, 10%, 46%);
+
+ /* Neutral */
+
+--Gray-100: hsl(225, 10%, 92%);
+
+
+  }
+}
+
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Kumbh Sans", sans-serif;
+}
+
+body{
+  background: var(--Blue-600);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 100vh;
+    
+}
+  
+h2{
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+
+p{
+  font-size: 1.25rem;
+  color: var(--Gray-500);
+  
+  font-weight: 400;
+}
+
+.main__container{
+  width: 320px;
+  border-radius: 10px;
+  background: #fff;
+  
+  text-align: center;
+  
+  
+}
+
+.footer{
+  display: flex;
+  justify-content: space-evenly;
+  padding: 2rem 0;
+}
+
+.footer p{
+  font-size: .875rem;
+}
+
+
+hr{
+  border: 1px solid var(--Gray-100);
+  margin: 2rem 0 0;
+}
+
+.profile__container{
+  
+  position: relative;
+  
+  margin-bottom: 5rem;
+}
+
+
+.bg__pattern{
+  object-fit: contain;
+  width: 100%;
+  border-radius: 10px 10px 0 0;
+  
+}
+  
+.profile{
+  border-radius: 50%;
+  border: 5px solid #fff;
+  z-index: 1;
+  
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  
+}
+.profile__name{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: .5rem;
+  
+  
+  margin-bottom: .5rem;
+}
+
+.profile__name p{
+  font-size: 1.5rem;
+}
+
+.london{
+  font-size: .875rem;
+}
+
+
+
+.attribution { 
+  font-size: 11px; 
+  text-align: center; 
+  margin: 5rem 0 0;
+}
+  
+  
+.attribution a {
+  color: hsl(228, 45%, 44%); 
+}
+
+picture{
+  width: 100%;
+  overflow: hidden;
+  
+  z-index: -1;
+  width: 978px ;
+  height: 978px;
+}
